@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery | RAHSAN DESIGN AND CONSTRUCTION COMPANY LIMITED</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#0A3D62', secondary: '#D4AF37', accent: '#FFFFFF', charcoal: '#222222' },
+                    fontFamily: { sans: ['Poppins', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- GLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(10, 61, 98, 0.8), rgba(10, 61, 98, 0.8)), url('assets/images/render-1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .filter-btn.active {
+            background-color: #D4AF37;
+            color: #0A3D62;
+            border-color: #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-white text-charcoal font-sans overflow-x-hidden">
+
+    <!-- Loading Screen -->
+    <div id="loader" class="fixed inset-0 z-[9999] bg-primary flex items-center justify-center">
+        <div class="w-16 h-16 border-4 border-secondary border-t-transparent rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header id="main-header" class="fixed w-full z-[1000] glass-nav transition-all duration-500">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="assets/logo/logo.jpg" alt="RAHSAN Logo" class="h-12 w-auto rounded">
+                <div class="hidden lg:block">
+                    <span class="text-white font-heading font-bold text-lg block leading-none">RAHSAN</span>
+                    <span class="text-secondary text-xs uppercase tracking-widest">Design & Construction</span>
+                </div>
+            </a>
+            <button id="menu-toggle" class="lg:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
+            <ul class="hidden lg:flex space-x-8 text-white font-medium">
+                <li><a href="index.html" class="hover:text-secondary transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-secondary transition">About</a></li>
+                <li><a href="services.html" class="hover:text-secondary transition">Services</a></li>
+                <li><a href="projects.html" class="hover:text-secondary transition">Projects</a></li>
+                <li><a href="gallery.html" class="text-secondary transition">Gallery</a></li>
+                <li><a href="team.html" class="hover:text-secondary transition">Team</a></li>
+                <li><a href="blog.html" class="hover:text-secondary transition">Blog</a></li>
+                <li><a href="contact.html" class="hover:text-secondary transition">Contact</a></li>
+            </ul>
+            <div class="hidden lg:flex items-center space-x-4">
+                <button id="dark-mode-toggle" class="text-white hover:text-secondary transition"><i class="fas fa-moon"></i></button>
+                <a href="contact.html" class="bg-secondary text-primary px-6 py-2 rounded font-bold hover:bg-white transition">Get Quote</a>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary text-white absolute w-full top-full left-0 py-6 px-4 shadow-xl border-t border-white/10">
+            <ul class="space-y-4 text-center">
+                <li><a href="index.html" class="block py-2">Home</a></li>
+                <li><a href="about.html" class="block py-2">About</a></li>
+                <li><a href="services.html" class="block py-2">Services</a></li>
+                <li><a href="projects.html" class="block py-2">Projects</a></li>
+                <li><a href="gallery.html" class="block py-2 text-secondary">Gallery</a></li>
+                <li><a href="team.html" class="block py-2">Team</a></li>
+                <li><a href="blog.html" class="block py-2">Blog</a></li>
+                <li><a href="contact.html" class="block py-2">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header pt-40 pb-20 text-center text-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-6xl font-heading font-bold mb-4" data-aos="fade-down">Our Gallery</h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto" data-aos="fade-up">A visual journey through our diverse projects, from foundations to architectural masterpieces.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+
+            <!-- Filters -->
+            <div class="flex flex-wrap justify-center gap-4 mb-16" data-aos="fade-up">
+                <button class="filter-btn active px-8 py-2 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition" data-filter="all">All Photos</button>
+                <button class="filter-btn px-8 py-2 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition" data-filter="residential">Residential</button>
+                <button class="filter-btn px-8 py-2 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition" data-filter="commercial">Commercial</button>
+                <button class="filter-btn px-8 py-2 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition" data-filter="road">Infrastructure</button>
+                <button class="filter-btn px-8 py-2 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition" data-filter="interior">Interior</button>
+            </div>
+
+            <!-- Photos Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+
+                <a href="assets/images/project-1.jpg" class="glightbox gallery-item residential relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in">
+                    <img src="assets/images/project-1.jpg" alt="Gallery 1" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/project-2.jpg" class="glightbox gallery-item commercial relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/project-2.jpg" alt="Gallery 2" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/render-1.jpg" class="glightbox gallery-item road relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/render-1.jpg" alt="Gallery 3" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/render-2.jpg" class="glightbox gallery-item commercial relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in">
+                    <img src="assets/images/render-2.jpg" alt="Gallery 4" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/render-3.jpg" class="glightbox gallery-item interior relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/render-3.jpg" alt="Gallery 5" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/render-4.jpg" class="glightbox gallery-item residential relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/render-4.jpg" alt="Gallery 6" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=800" class="glightbox gallery-item road relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=800" alt="Gallery 7" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/project-1.jpg" class="glightbox gallery-item interior relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/project-1.jpg" alt="Gallery 8" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+                <a href="assets/images/project-2.jpg" class="glightbox gallery-item commercial relative overflow-hidden rounded-xl h-80 shadow-lg block" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/project-2.jpg" alt="Gallery 9" class="w-full h-full object-cover transition duration-500">
+                    <div class="absolute inset-0 bg-primary/60 opacity-0 hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-4xl"></i>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div>
+                <img src="assets/logo/logo.jpg" alt="RAHSAN Logo" class="h-16 w-auto mb-8 rounded">
+                <p class="text-gray-400 mb-8">RAHSAN Design and Construction Company Limited is a leading engineering and construction firm in Nigeria.</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="index.html" class="hover:text-secondary transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-secondary transition">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-secondary transition">Services</a></li>
+                    <li><a href="projects.html" class="hover:text-secondary transition">Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Services</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li>Building Construction</li>
+                    <li>Civil Engineering</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Contact</h4>
+                <ul class="space-y-6 text-gray-400">
+                    <li class="flex items-start space-x-4"><i class="fas fa-map-marker-alt text-secondary"></i><span>123 Construction Avenue, Lagos.</span></li>
+                    <li class="flex items-center space-x-4"><i class="fas fa-phone-alt text-secondary"></i><span>+234 800 RAHSAN</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 border-t border-white/10 pt-8 text-center text-gray-500">
+            <p>&copy; 2024 RAHSAN DESIGN AND CONSTRUCTION COMPANY LIMITED.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script>
+        // GLightbox Initialization
+        const lightbox = GLightbox({
+            touchNavigation: true,
+            loop: true,
+            autoplayVideos: true
+        });
+
+        // Filter Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                        setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => { item.style.display = 'none'; }, 300);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

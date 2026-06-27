@@ -1,0 +1,105 @@
+/* Custom Styles for RAHSAN Website */
+
+:root {
+    --primary: #0A3D62;
+    --secondary: #D4AF37;
+    --charcoal: #222222;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* Header/Nav Styles */
+#main-header.scrolled {
+    background: rgba(10, 61, 98, 0.95);
+    padding: 0.5rem 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Animations */
+.hover-zoom {
+    transition: transform 0.5s ease;
+}
+.hover-zoom:hover {
+    transform: scale(1.1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary);
+}
+
+/* Hero Overlay */
+.hero-gradient {
+    background: linear-gradient(to right, rgba(10, 61, 98, 0.8), rgba(10, 61, 98, 0.4));
+}
+
+/* Stats Counter */
+.counter {
+    display: inline-block;
+}
+
+/* Swiper Adjustments */
+.hero-swiper .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    opacity: 0.5;
+}
+.hero-swiper .swiper-pagination-bullet-active {
+    opacity: 1;
+    background: var(--secondary);
+    width: 30px;
+    border-radius: 5px;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+}
+body.dark-mode .bg-white {
+    background-color: #222222 !important;
+    color: #f5f5f5;
+}
+body.dark-mode .text-primary {
+    color: #D4AF37;
+}
+body.dark-mode .text-gray-600,
+body.dark-mode .text-gray-500 {
+    color: #ccc;
+}
+body.dark-mode .bg-gray-50 {
+    background-color: #1a1a1a !important;
+}
+
+/* Loader */
+#loader.fade-out {
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s;
+}
+
+/* Mobile Menu Transition */
+#mobile-menu {
+    transition: all 0.3s ease-in-out;
+}
+#mobile-menu.active {
+    display: block;
+    animation: slideDown 0.4s ease forwards;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

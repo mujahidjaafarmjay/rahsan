@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Insights | RAHSAN DESIGN AND CONSTRUCTION COMPANY LIMITED</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#0A3D62', secondary: '#D4AF37', accent: '#FFFFFF', charcoal: '#222222' },
+                    fontFamily: { sans: ['Poppins', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(10, 61, 98, 0.8), rgba(10, 61, 98, 0.8)), url('assets/images/render-1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white text-charcoal font-sans overflow-x-hidden">
+
+    <!-- Loading Screen -->
+    <div id="loader" class="fixed inset-0 z-[9999] bg-primary flex items-center justify-center">
+        <div class="w-16 h-16 border-4 border-secondary border-t-transparent rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header id="main-header" class="fixed w-full z-[1000] glass-nav transition-all duration-500">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="assets/logo/logo.jpg" alt="RAHSAN Logo" class="h-12 w-auto rounded">
+                <div class="hidden lg:block">
+                    <span class="text-white font-heading font-bold text-lg block leading-none">RAHSAN</span>
+                    <span class="text-secondary text-xs uppercase tracking-widest">Design & Construction</span>
+                </div>
+            </a>
+            <button id="menu-toggle" class="lg:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
+            <ul class="hidden lg:flex space-x-8 text-white font-medium">
+                <li><a href="index.html" class="hover:text-secondary transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-secondary transition">About</a></li>
+                <li><a href="services.html" class="hover:text-secondary transition">Services</a></li>
+                <li><a href="projects.html" class="hover:text-secondary transition">Projects</a></li>
+                <li><a href="gallery.html" class="hover:text-secondary transition">Gallery</a></li>
+                <li><a href="team.html" class="hover:text-secondary transition">Team</a></li>
+                <li><a href="blog.html" class="text-secondary transition">Blog</a></li>
+                <li><a href="contact.html" class="hover:text-secondary transition">Contact</a></li>
+            </ul>
+            <div class="hidden lg:flex items-center space-x-4">
+                <button id="dark-mode-toggle" class="text-white hover:text-secondary transition"><i class="fas fa-moon"></i></button>
+                <a href="contact.html" class="bg-secondary text-primary px-6 py-2 rounded font-bold hover:bg-white transition">Get Quote</a>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary text-white absolute w-full top-full left-0 py-6 px-4 shadow-xl border-t border-white/10">
+            <ul class="space-y-4 text-center">
+                <li><a href="index.html" class="block py-2">Home</a></li>
+                <li><a href="about.html" class="block py-2">About</a></li>
+                <li><a href="services.html" class="block py-2">Services</a></li>
+                <li><a href="projects.html" class="block py-2">Projects</a></li>
+                <li><a href="gallery.html" class="block py-2">Gallery</a></li>
+                <li><a href="team.html" class="block py-2">Team</a></li>
+                <li><a href="blog.html" class="block py-2 text-secondary">Blog</a></li>
+                <li><a href="contact.html" class="block py-2">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header pt-40 pb-20 text-center text-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-6xl font-heading font-bold mb-4" data-aos="fade-down">Blog & Industry Insights</h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto" data-aos="fade-up">Stay updated with the latest trends, safety tips, and engineering innovations in the construction world.</p>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Blog 1 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 group" data-aos="fade-up">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="assets/images/project-1.jpg" alt="Construction Trends" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-secondary text-primary font-bold px-4 py-1 rounded text-sm">Trends</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-gray-400 text-sm mb-4 space-x-4">
+                            <span><i class="far fa-calendar-alt mr-2 text-secondary"></i>Nov 15, 2023</span>
+                            <span><i class="far fa-user mr-2 text-secondary"></i>Admin</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4 hover:text-secondary transition cursor-pointer">The Future of Green Building in Nigeria</h3>
+                        <p class="text-gray-500 mb-6">Exploring how sustainable materials and energy-efficient designs are reshaping the Nigerian construction landscape.</p>
+                        <a href="#" class="text-primary font-bold hover:text-secondary transition flex items-center">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800" alt="Safety Practices" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-secondary text-primary font-bold px-4 py-1 rounded text-sm">Safety</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-gray-400 text-sm mb-4 space-x-4">
+                            <span><i class="far fa-calendar-alt mr-2 text-secondary"></i>Oct 28, 2023</span>
+                            <span><i class="far fa-user mr-2 text-secondary"></i>Safety Lead</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4 hover:text-secondary transition cursor-pointer">Top 10 Safety Practices on Modern Construction Sites</h3>
+                        <p class="text-gray-500 mb-6">A comprehensive guide to ensuring worker safety and project integrity during high-rise construction.</p>
+                        <a href="#" class="text-primary font-bold hover:text-secondary transition flex items-center">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="assets/images/render-3.jpg" alt="Home Remodeling" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-secondary text-primary font-bold px-4 py-1 rounded text-sm">Interior</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-gray-400 text-sm mb-4 space-x-4">
+                            <span><i class="far fa-calendar-alt mr-2 text-secondary"></i>Oct 10, 2023</span>
+                            <span><i class="far fa-user mr-2 text-secondary"></i>Design Dept</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-4 hover:text-secondary transition cursor-pointer">Maximizing Small Spaces: Tips for Urban Remodeling</h3>
+                        <p class="text-gray-500 mb-6">How to transform compact city apartments into functional and luxurious living spaces through smart engineering.</p>
+                        <a href="#" class="text-primary font-bold hover:text-secondary transition flex items-center">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-16 space-x-2">
+                <a href="#" class="w-12 h-12 flex items-center justify-center bg-primary text-white rounded-lg font-bold">1</a>
+                <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-100 text-primary rounded-lg font-bold hover:bg-secondary transition">2</a>
+                <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-100 text-primary rounded-lg font-bold hover:bg-secondary transition">3</a>
+                <a href="#" class="w-12 h-12 flex items-center justify-center bg-gray-100 text-primary rounded-lg font-bold hover:bg-secondary transition"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div>
+                <img src="assets/logo/logo.jpg" alt="RAHSAN Logo" class="h-16 w-auto mb-8 rounded">
+                <p class="text-gray-400 mb-8">RAHSAN Design and Construction Company Limited is a leading engineering and construction firm in Nigeria.</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="index.html" class="hover:text-secondary transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-secondary transition">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-secondary transition">Services</a></li>
+                    <li><a href="projects.html" class="hover:text-secondary transition">Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Services</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li>Building Construction</li>
+                    <li>Civil Engineering</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Contact</h4>
+                <ul class="space-y-6 text-gray-400">
+                    <li class="flex items-start space-x-4"><i class="fas fa-map-marker-alt text-secondary"></i><span>123 Construction Avenue, Lagos.</span></li>
+                    <li class="flex items-center space-x-4"><i class="fas fa-phone-alt text-secondary"></i><span>+234 800 RAHSAN</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 border-t border-white/10 pt-8 text-center text-gray-500">
+            <p>&copy; 2024 RAHSAN DESIGN AND CONSTRUCTION COMPANY LIMITED.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
