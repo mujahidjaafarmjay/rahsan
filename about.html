@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | RAHSAN DESIGN AND CONSTRUCTION COMPANY LIMITED</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#0A3D62', secondary: '#D4AF37', accent: '#FFFFFF', charcoal: '#222222' },
+                    fontFamily: { sans: ['Poppins', 'sans-serif'], heading: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(10, 61, 98, 0.8), rgba(10, 61, 98, 0.8)), url('assets/images/render-2.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white text-charcoal font-sans overflow-x-hidden">
+
+    <!-- Loading Screen -->
+    <div id="loader" class="fixed inset-0 z-[9999] bg-primary flex items-center justify-center">
+        <div class="w-16 h-16 border-4 border-secondary border-t-transparent rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header id="main-header" class="fixed w-full z-[1000] glass-nav transition-all duration-500">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="assets/logo/logo.jpg" alt="RAHSAN Logo" class="h-12 w-auto rounded">
+                <div class="hidden lg:block">
+                    <span class="text-white font-heading font-bold text-lg block leading-none">RAHSAN</span>
+                    <span class="text-secondary text-xs uppercase tracking-widest">Design & Construction</span>
+                </div>
+            </a>
+            <button id="menu-toggle" class="lg:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
+            <ul class="hidden lg:flex space-x-8 text-white font-medium">
+                <li><a href="index.html" class="hover:text-secondary transition">Home</a></li>
+                <li><a href="about.html" class="text-secondary transition">About</a></li>
+                <li><a href="services.html" class="hover:text-secondary transition">Services</a></li>
+                <li><a href="projects.html" class="hover:text-secondary transition">Projects</a></li>
+                <li><a href="gallery.html" class="hover:text-secondary transition">Gallery</a></li>
+                <li><a href="team.html" class="hover:text-secondary transition">Team</a></li>
+                <li><a href="blog.html" class="hover:text-secondary transition">Blog</a></li>
+                <li><a href="contact.html" class="hover:text-secondary transition">Contact</a></li>
+            </ul>
+            <div class="hidden lg:flex items-center space-x-4">
+                <button id="dark-mode-toggle" class="text-white hover:text-secondary transition"><i class="fas fa-moon"></i></button>
+                <a href="contact.html" class="bg-secondary text-primary px-6 py-2 rounded font-bold hover:bg-white transition">Get Quote</a>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary text-white absolute w-full top-full left-0 py-6 px-4 shadow-xl border-t border-white/10">
+            <ul class="space-y-4 text-center">
+                <li><a href="index.html" class="block py-2">Home</a></li>
+                <li><a href="about.html" class="block py-2 text-secondary">About</a></li>
+                <li><a href="services.html" class="block py-2">Services</a></li>
+                <li><a href="projects.html" class="block py-2">Projects</a></li>
+                <li><a href="gallery.html" class="block py-2">Gallery</a></li>
+                <li><a href="team.html" class="block py-2">Team</a></li>
+                <li><a href="blog.html" class="block py-2">Blog</a></li>
+                <li><a href="contact.html" class="block py-2">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header pt-40 pb-20 text-center text-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-6xl font-heading font-bold mb-4" data-aos="fade-down">About Our Company</h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto" data-aos="fade-up">Building excellence, delivering quality, and shaping the future of Nigeria's infrastructure.</p>
+        </div>
+    </section>
+
+    <!-- Company Overview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center -mx-4">
+                <div class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0" data-aos="fade-right">
+                    <img src="assets/images/render-1.jpg" alt="Construction Site" class="rounded-2xl shadow-2xl">
+                </div>
+                <div class="w-full lg:w-1/2 px-4" data-aos="fade-left">
+                    <div class="lg:pl-12">
+                        <span class="text-secondary font-bold uppercase tracking-widest block mb-4">Who We Are</span>
+                        <h2 class="text-3xl md:text-5xl font-heading font-bold text-primary mb-6">A Legacy of Quality and Innovation</h2>
+                        <p class="text-gray-600 mb-6 text-lg">RAHSAN Design and Construction Company Limited is a premier Nigerian construction and engineering firm. We specialize in providing comprehensive solutions for residential, commercial, and industrial projects.</p>
+                        <p class="text-gray-600 mb-8">Founded on the principles of integrity and excellence, we have grown to become a trusted partner for government agencies and private developers alike. Our team of highly skilled professionals works tirelessly to ensure that every project we undertake meets the highest international standards.</p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="bg-gray-50 p-6 rounded-xl border-l-4 border-secondary">
+                                <h4 class="font-bold text-primary mb-2 text-xl">Our Mission</h4>
+                                <p class="text-sm text-gray-500">To provide world-class engineering and construction solutions that exceed client expectations through innovation and quality craftsmanship.</p>
+                            </div>
+                            <div class="bg-gray-50 p-6 rounded-xl border-l-4 border-secondary">
+                                <h4 class="font-bold text-primary mb-2 text-xl">Our Vision</h4>
+                                <p class="text-sm text-gray-500">To be the leading construction company in Africa, recognized for our commitment to safety, sustainability, and excellence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 text-center mb-16">
+            <span class="text-secondary font-bold uppercase tracking-widest block mb-4">Our Core Values</span>
+            <h2 class="text-3xl md:text-5xl font-heading font-bold text-primary">What We Stand For</h2>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-xl shadow-lg text-center" data-aos="fade-up">
+                    <div class="text-secondary text-5xl mb-6"><i class="fas fa-handshake"></i></div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Integrity</h3>
+                    <p class="text-gray-500">We maintain the highest standards of honesty and transparency in all our dealings.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-secondary text-5xl mb-6"><i class="fas fa-medal"></i></div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Excellence</h3>
+                    <p class="text-gray-500">We strive for perfection in every project, ensuring superior quality and craftsmanship.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-secondary text-5xl mb-6"><i class="fas fa-lightbulb"></i></div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Innovation</h3>
+                    <p class="text-gray-500">We embrace new technologies and methods to deliver smarter, more efficient solutions.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-secondary text-5xl mb-6"><i class="fas fa-shield-virus"></i></div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Safety</h3>
+                    <p class="text-gray-500">The safety of our team and the community is our top priority in every site operation.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-secondary text-5xl mb-6"><i class="fas fa-users"></i></div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Accountability</h3>
+                    <p class="text-gray-500">We take full responsibility for our actions and the outcomes of our projects.</p>
+                </div>
+                <div class="bg-white p-10 rounded-xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="500">
+                    <div class="text-secondary text-5xl mb-6"><i class="fas fa-leaf"></i></div>
+                    <h3 class="text-xl font-bold text-primary mb-4">Sustainability</h3>
+                    <p class="text-gray-500">We are committed to environmentally friendly practices and sustainable building methods.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Timeline -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-bold uppercase tracking-widest block mb-4">Our Journey</span>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-primary">Company Milestones</h2>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Vertical Line -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-1 h-full bg-gray-100 hidden md:block"></div>
+
+                <!-- 2009 -->
+                <div class="relative mb-12 md:mb-24 flex flex-col md:flex-row items-center" data-aos="fade-up">
+                    <div class="w-full md:w-1/2 md:pr-12 text-center md:text-right mb-4 md:mb-0">
+                        <h4 class="text-2xl font-bold text-primary mb-2">Company Founded</h4>
+                        <p class="text-gray-500">RAHSAN was established with a small team of passionate engineers.</p>
+                    </div>
+                    <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-primary font-bold z-10 shadow-lg mb-4 md:mb-0">2009</div>
+                    <div class="w-full md:w-1/2 md:pl-12 hidden md:block"></div>
+                </div>
+
+                <!-- 2014 -->
+                <div class="relative mb-12 md:mb-24 flex flex-col md:flex-row items-center" data-aos="fade-up">
+                    <div class="w-full md:w-1/2 md:pr-12 hidden md:block"></div>
+                    <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-primary font-bold z-10 shadow-lg mb-4 md:mb-0">2014</div>
+                    <div class="w-full md:w-1/2 md:pl-12 text-center md:text-left">
+                        <h4 class="text-2xl font-bold text-primary mb-2">First Major Government Project</h4>
+                        <p class="text-gray-500">Successfully completed our first multi-million naira road construction project.</p>
+                    </div>
+                </div>
+
+                <!-- 2019 -->
+                <div class="relative mb-12 md:mb-24 flex flex-col md:flex-row items-center" data-aos="fade-up">
+                    <div class="w-full md:w-1/2 md:pr-12 text-center md:text-right mb-4 md:mb-0">
+                        <h4 class="text-2xl font-bold text-primary mb-2">Lagos Office Expansion</h4>
+                        <p class="text-gray-500">Opened our state-of-the-art headquarters in Victoria Island, Lagos.</p>
+                    </div>
+                    <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-primary font-bold z-10 shadow-lg mb-4 md:mb-0">2019</div>
+                    <div class="w-full md:w-1/2 md:pl-12 hidden md:block"></div>
+                </div>
+
+                <!-- 2023 -->
+                <div class="relative flex flex-col md:flex-row items-center" data-aos="fade-up">
+                    <div class="w-full md:w-1/2 md:pr-12 hidden md:block"></div>
+                    <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-primary font-bold z-10 shadow-lg mb-4 md:mb-0">2023</div>
+                    <div class="w-full md:w-1/2 md:pl-12 text-center md:text-left">
+                        <h4 class="text-2xl font-bold text-primary mb-2">Award for Excellence</h4>
+                        <p class="text-gray-500">Recognized as Nigeria's Most Innovative Construction Company of the year.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div>
+                <img src="assets/logo/logo.jpg" alt="RAHSAN Logo" class="h-16 w-auto mb-8 rounded">
+                <p class="text-gray-400 mb-8">RAHSAN Design and Construction Company Limited is a leading engineering and construction firm in Nigeria.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-secondary transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-secondary transition"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-secondary transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="index.html" class="hover:text-secondary transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-secondary transition">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-secondary transition">Services</a></li>
+                    <li><a href="projects.html" class="hover:text-secondary transition">Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Services</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li>Building Construction</li>
+                    <li>Civil Engineering</li>
+                    <li>Architectural Design</li>
+                    <li>Project Management</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-8 border-l-4 border-secondary pl-4">Contact</h4>
+                <ul class="space-y-6 text-gray-400">
+                    <li class="flex items-start space-x-4"><i class="fas fa-map-marker-alt text-secondary"></i><span>123 Construction Avenue, Lagos.</span></li>
+                    <li class="flex items-center space-x-4"><i class="fas fa-phone-alt text-secondary"></i><span>+234 800 RAHSAN</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 border-t border-white/10 pt-8 text-center text-gray-500">
+            <p>&copy; 2024 RAHSAN DESIGN AND CONSTRUCTION COMPANY LIMITED.</p>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
